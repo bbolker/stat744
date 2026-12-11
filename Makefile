@@ -7,7 +7,8 @@ target = Makefile
 
 ##################################################################
 
-Sources += Makefile README.md 
+Sources = Makefile
+Sources += README.md .gitignore
 
 msrepo = https://github.com/dushoff
 ms = makestuff
